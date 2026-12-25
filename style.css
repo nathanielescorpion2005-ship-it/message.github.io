@@ -1,0 +1,13 @@
+body{margin:0;min-height:100vh;padding:20px 12px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;font:500 16px/1.7 Quicksand,sans-serif;color:#fff;background:radial-gradient(circle at 50% 20%,#d9264f,#8e0732 55%,#3d0214) fixed}
+h1,h2{font-family:Pacifico,cursive;font-weight:400;text-align:center;line-height:1.5}
+button{font:700 1rem Quicksand,sans-serif;border:0;border-radius:99px;padding:12px 26px;margin:6px;cursor:pointer;background:#fff;color:#8e0732;transition:transform .3s}
+#gate{text-align:center}.big{font-size:6rem;animation:bounce 1s infinite alternate}
+#card,#letter{display:none;width:100%;max-width:640px;text-align:center}
+.open #gate{display:none}.open #card{display:block;animation:pop .8s cubic-bezier(.2,1.5,.4,1)}.open.more #letter{display:block}
+svg{width:100%;display:block}
+.pair{display:flex}.pair img{width:50%;aspect-ratio:1;object-fit:cover;border-radius:50%;box-sizing:border-box;border:7px solid #b3093f;box-shadow:0 12px 28px rgba(0,0,0,.45)}
+.pair img+img{margin-top:4%}
+.note{text-align:left;padding:30px 24px;margin:36px 0 18px;border-radius:70px;background:radial-gradient(circle at 20% 8%,#e8305f,#b3093f 40%,#6d0626);box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.paper{background:#fff8f6;color:#6d0626;border-radius:28px}.paper img{width:100%;border-radius:18px}
+.fall{position:fixed;top:-50px;font-size:2rem;pointer-events:none;animation:fall 3s linear forwards}
+@keyframes bounce{to{transform:translateY(-20px)}}@keyframes pop{from{transform:scale(0)}}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
